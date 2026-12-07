@@ -2,7 +2,9 @@
 
 **Find your way through the literature.** · 别在文献堆里迷路。
 
-PaperTrail 是一个基于 Python 的科研文献引用关系分析与可视化工具。从手头的 **1–3 篇种子论文** 出发，沿着 [Semantic Scholar Academic Graph API](https://api.semanticscholar.org/api-docs/graphs) 进行有限、可追溯的单层（one-hop）引用扩展，生成可点击的**有向引用网络**、按方向分组的**可解释候选清单**、**样本统计**以及独立持久化的**个人阅读库**。
+PaperTrail 是一个基于 Python 的科研文献探索与管理工具。
+当你读到一篇感兴趣的论文，想了解它建立在哪些研究之上、后来又有哪些研究引用了它，或者不知道下一篇论文该读什么时，PaperTrail 可以帮你梳理这些关系。
+只需提供 1–3 篇起始论文，PaperTrail 就能通过 Semantic Scholar Academic Graph API 获取相关文献，构建可交互的引用关系图，帮助你发现值得进一步阅读的论文，并建立自己的文献阅读库。
 
 ![PaperTrail 首页](docs/images/ui-00-home.jpg)
 
